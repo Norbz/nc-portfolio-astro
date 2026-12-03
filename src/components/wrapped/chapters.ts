@@ -14,13 +14,13 @@ export interface Chapter {
 }
 
 export const chapters: Chapter[] = [
-  { title: 'Let’s dive in the past year' },
+  { title: 'Let’s dive into the past year' },
   { title: 'Landing pages' },
   { title: 'A new partner!', month: 'April', text: 'And lots of emails.' },
   { title: 'Non-profit work' },
   { title: 'Wireframes' },
   { title: 'Prototypes' },
-  { title: 'Holidays', month: 'August' },
+  { title: 'Some holidays', month: 'August' },
   { title: 'Backend', month: 'October', text: 'Infrastructure, security…' },
   { title: 'Lots of releases' },
   {
