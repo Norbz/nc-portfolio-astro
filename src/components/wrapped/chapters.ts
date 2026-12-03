@@ -14,32 +14,32 @@ export interface Chapter {
 }
 
 export const chapters: Chapter[] = [
-  { title: '2026 c’est…' },
-  { title: 'Des landings' },
-  { title: 'Un contrat', month: 'Avril', text: 'Et beaucoup de mails.' },
-  { title: 'De l’associatif' },
-  { title: 'Des wireframes' },
-  { title: 'Des prototypes' },
-  { title: 'Des vacances', month: 'Août' },
-  { title: 'Du backend', month: 'Octobre', text: 'De l’infra, de la sécu…' },
-  { title: 'Plein de livraisons' },
+  { title: 'Let’s dive in the past year' },
+  { title: 'Landing pages' },
+  { title: 'A new partner!', month: 'April', text: 'And lots of emails.' },
+  { title: 'Non-profit work' },
+  { title: 'Wireframes' },
+  { title: 'Prototypes' },
+  { title: 'Holidays', month: 'August' },
+  { title: 'Backend', month: 'October', text: 'Infrastructure, security…' },
+  { title: 'Lots of releases' },
   {
     title: 'High score',
-    text: 'Le tableau de 2026.',
+    text: 'The 2026 leaderboard.',
     stats: [
       // Sorted by value. GitHub figures, account Norbz, 2026. Commits: 843 on
       // default branches (commit search, 293 of them squash merges) plus 817
       // authored by Norbz on PR branches. PRs and issues authored, releases
-      // published. Coffees: counted by hand. Mails: Gmail estimate, about 200
+      // published. Coffees: counted by hand. Emails: Gmail estimate, about 200
       // threads sent plus 680 received (promotions, social, updates and forums
       // excluded).
       { label: 'COMMITS', value: 1660 },
-      { label: 'MAILS', value: 880 },
-      { label: 'CAFÉS', value: 663 },
+      { label: 'EMAILS', value: 880 },
+      { label: 'COFFEES', value: 663 },
       { label: 'PR', value: 326 },
       { label: 'ISSUES', value: 130 },
-      { label: 'LIVRAISONS', value: 101 },
+      { label: 'RELEASES', value: 101 },
     ],
   },
-  { title: 'Bonne année 2027', text: 'Meilleurs vœux pour cette nouvelle année. Construisons de belles choses ensemble.' },
+  { title: 'Happy new year 2027', text: 'Best wishes for the year ahead. Let’s build great things together.' },
 ];

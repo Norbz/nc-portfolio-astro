@@ -13,14 +13,13 @@ interface Props {
   accent?: string;
   title?: string;
   description?: string;
-  lang?: string;
 }
-const { accent, title, description, lang = 'en' } = Astro.props;
+const { accent, title, description } = Astro.props;
 const umamiHost = import.meta.env.PUBLIC_UMAMI_HOST;
 const umamiWebsiteId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID;
 ---
 <!doctype html>
-<html lang={lang} style={accent ? `--mainColor: ${accent}` : ''}>
+<html lang="en" style={accent ? `--mainColor: ${accent}` : ''}>
 	<head>
 		<meta charset="UTF-8" />
 		<title>{title ?? 'Nicolas Chesné - Fullstack Freelance Developer'}</title>
